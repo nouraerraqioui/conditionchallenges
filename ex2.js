@@ -6,6 +6,6 @@ if (nombre>0){
 else if(nombre<0){
     console.log("le nombre et negative")
 }
-else{
+else if {
     console.log("le nombre et nul")
 }
